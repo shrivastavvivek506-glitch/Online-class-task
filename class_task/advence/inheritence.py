@@ -1,3 +1,5 @@
+#single ihertence
+
 class father():
     hotel_name = "A TO Z:"
 
@@ -8,3 +10,4 @@ childe_obj = childe()
 
 print(childe_obj.car_name)
 print(childe_obj.hotel_name)
+
